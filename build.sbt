@@ -58,7 +58,7 @@ lazy val root = project
     coverageExcludedFiles := "*Main*",
 
     libraryDependencies += "org.scalafx" %% "scalafx" % "21.0.0-R32", // aus Kompatibilität nicht aktueller
-    libraryDependencies += "org.scalameta" %% "munit" % "1.2.1" % Test,
+    libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
     libraryDependencies += "org.scalatest" %% "scalatest" % "3.2.19" % Test,
     libraryDependencies += "org.scoverage" % "sbt-coveralls_2.12_1.0" % "1.3.15",
     libraryDependencies += "org.scala-lang.modules" %% "scala-xml" % "2.4.0",
