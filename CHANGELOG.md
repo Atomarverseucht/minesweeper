@@ -1,3 +1,10 @@
+## [2.2.3](https://github.com/Atomarverseucht/minesweeper/compare/2.2.2...2.2.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* dev ([5c1a8bb](https://github.com/Atomarverseucht/minesweeper/commit/5c1a8bb00439d43de04d702339211e5ab6986a19))
+
 ## [2.2.3-dev.1](https://github.com/Atomarverseucht/minesweeper/compare/2.2.2...2.2.3-dev.1) (2026-05-18)
 
 
